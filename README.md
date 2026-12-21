@@ -78,3 +78,10 @@ AI 能读到仓库内容就说明搞定了；读不到就回到第 3 步检查�
 - 第三方应用访问策略：https://github.com/organizations/GLAGrowth/settings/oauth_application_policy
 
 每个厂商（Anthropic、OpenAI……）的 App 在组织里**只需批准一次**，之后其他同事连接时就不会卡在审批上了。
+
+**已批准的 AI 工具 App**（用这些工具的同事不需要再等审批）：
+
+- ✅ Claude（Anthropic）
+- ✅ ChatGPT / Codex（OpenAI）
+
+新批准了其他工具，在这里加一行。
