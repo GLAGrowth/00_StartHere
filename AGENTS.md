@@ -55,6 +55,16 @@ https://github.com/organizations/GLAGrowth/settings/installations 批准。告�
 
 读取 `GLAGrowth/01_MustRead`，先读它根目录的入口文件（`AGENTS.md` / `CLAUDE.md` / `README.md`），之后按那个仓库里的规则和 skill 工作。告诉用户："权限已经配好，接下来按 01_MustRead 的规则工作。"
 
+## 5. 接入 Coolify MCP
+
+按 `01_MustRead` 的 `tools.md` 里"接入 Coolify MCP"一节，帮用户在当前客户端添加 `gla-coolify`。地址和步骤只在那个私有仓库里，不要写到这里。
+
+- 你能改本机配置：征得用户同意后代为添加，GitHub 登录由用户本人在浏览器里完成。
+- 你改不了客户端设置（多数云端型）：告诉用户在哪里点、填什么，一次一步。
+- 客户端不支持自定义 MCP：直接告诉用户，跳过这一步。
+
+接好后只读调用一次，列出 Coolify 里的服务器，和 `01_MustRead` 的 `servers/list.md` 核对，把结果告诉用户。
+
 ## 安全规则
 
 - 不要让用户在对话里发送密码、token、验证码。
