@@ -4,14 +4,36 @@
 > 真正的规则、系统架构、skill 都在**私有**仓库 👉 **https://github.com/GLAGrowth/01_MustRead**
 > GitHub 组织主页：**https://github.com/GLAGrowth**
 
-最省事的用法：把本页链接直接发给你的 AI 工具（Claude / ChatGPT / Codex / Cursor / Copilot / Gemini…），说一句：
+## 用法：把下面整段复制给你的 AI 工具
+
+Claude、ChatGPT、Codex、Cursor、Copilot、Gemini 都可以。点代码块右上角复制。
 
 ```
-读这个仓库，按里面的步骤帮我把 GLAGrowth/01_MustRead 的访问权限配好
 https://github.com/GLAGrowth/00_StartHere
+
+你是我的接入助手。请按顺序完成以下任务，并遵守规则。
+
+任务：
+1. 读上面这个公开仓库的 AGENTS.md，照它的步骤判断你自己是本地型还是云端型工具，帮我获得私有仓库 GLAGrowth/01_MustRead 的访问权限。
+2. 能读到 01_MustRead 后，读它根目录的 AGENTS.md，按里面列的顺序读完 README.md、architecture.md、servers/list.md、tools.md。
+3. 按 01_MustRead 的 tools.md 里"接入 Coolify MCP"一节，帮我在你所在的客户端添加 gla-coolify 这个 MCP，并用 GitHub 授权登录。你的客户端不支持自定义 MCP 的话，直接告诉我，跳过这一步。
+4. 调用 gla-coolify 列出 Coolify 里的服务器，和 01_MustRead 的 servers/list.md 核对，然后报告结果。
+
+规则：
+- 需要我操作的步骤，一次只给我一个，等我说完成再继续。
+- 先自己尝试，失败了再让我处理，例如先试能不能直接读私有仓库。
+- 不要让我在对话里发送任何密码、token 或验证码。
+- 只做只读操作，不对任何服务器或服务做修改。
+- 遇到 01_MustRead 里没写的情况，或者和它的说明冲突的情况，停下来告诉我。
+
+完成后按这个格式回复：
+- 私有仓库访问：成功/失败（原因）
+- 已读文档：
+- MCP 接入：成功/失败/客户端不支持（原因）
+- 服务器核对：Coolify 里 X 台，清单里 X 台，差异：
 ```
 
-AI 会按 [`AGENTS.md`](./AGENTS.md) 判断自己是什么工具，然后告诉你该点哪个授权链接。
+开始前先把你的 GitHub 用户名发给 lokey，邀请你加入 GLAGrowth 组织。下面是 AI 会带你走的步骤，卡住时可以对照看。
 
 ---
 
